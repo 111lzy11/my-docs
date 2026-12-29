@@ -1,0 +1,9 @@
+site_name: 开源软件开发实验文档
+site_description: MkDocs + Material 静态文档示例
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 指南: guide.md
+  - API: api.md
